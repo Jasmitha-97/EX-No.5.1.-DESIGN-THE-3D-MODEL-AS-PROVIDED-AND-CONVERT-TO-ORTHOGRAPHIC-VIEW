@@ -38,7 +38,6 @@ STEP-6:
 ## OUTPUT
 
 <img width="750" height="587" alt="Screenshot 2026-11-30 192424" src="https://github.com/user-attachments/assets/a1093aea-0f4d-4596-a746-bd4342eb1c7a" />
-<img width="632" height="446" alt="WhatsApp Image 2026-11-30 at 9 08 05 PM" src="https://github.com/user-attachments/assets/9abe35cc-233a-48e4-a100-e00edb1b1c76" />
 
 ## RESULT:
 Thus, the given 3D model is converted into orthographic view.
